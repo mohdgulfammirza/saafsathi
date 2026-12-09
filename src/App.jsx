@@ -20,7 +20,7 @@ function App() {
         <div className="max-w-md mx-auto px-6 py-4 text-center">
           <p className="text-xs sm:text-sm text-slate-500">
             © {currentYear}{" "}
-            <span className="font-semibold text-slate-700">SaafSaathi</span>.
+            <span className="font-semibold text-slate-700">SaafSaathi</span>
             All Rights Reserved.
           </p>
         </div>
